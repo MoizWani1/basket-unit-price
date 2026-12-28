@@ -3,6 +3,7 @@
 Everyday grocery shopping gets harder when two shops use different pack sizes or multibuys. [NIST's Unit Pricing Guide](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/1181e2025/NIST.SP.1181e2025.html) describes consistent unit pricing as a way to compare quantities and value. Basketwise extends this idea to **whole-pack shopping**: the cheapest per kg is not necessarily the cheapest way to buy enough for dinner.
 
 ## Features
+- Item-first market layout with a live itemized receipt; jump to the receipt on mobile.
 - Compare weight (g/kg), volume (mL/L) and item count separately; unit prices match equivalent measures.
 - Define needed quantity and allowed surplus, then compare repeatable whole-deal offers (e.g. 2 × 750 g for a single deal price).
 - Use exact minimum cost mixed-deal optimization within the chosen quantity bounds; tie-break toward smaller surplus.
@@ -25,3 +26,5 @@ Built independently in vanilla semantic HTML, CSS and ES modules. No external de
 ## Interface preview
 
 ![Desktop application preview](screenshots/desktop.png)
+
+UI component attribution: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
